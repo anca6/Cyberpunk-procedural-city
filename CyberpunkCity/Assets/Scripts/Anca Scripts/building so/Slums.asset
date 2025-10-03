@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e73a53b43faa114facfdfd22395aafa, type: 3}
+  m_Name: Slums
+  m_EditorClassIdentifier: 
+  prefabVariants:
+  - {fileID: 2498123553383360891, guid: 4ca57570341d38a4280668aefacb8e22, type: 3}
+  density: 0.272
+  scale: 1
+  area: {x: 2, y: 2}

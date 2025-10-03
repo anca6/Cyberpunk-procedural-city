@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88d235afd60209e4aa59456a7ae88a81, type: 3}
+  m_Name: Residential 1
+  m_EditorClassIdentifier: 
+  segmentsRange:
+    min: 2
+    max: 3
+  floorHeightRange:
+    min: 1
+    max: 3
+  floorWidthRange:
+    min: 1
+    max: 3
+  horizontalOffsetRange: {x: 0.1, y: 0.3}
+  density: 0.771
+  wallPrefabs:
+  - {fileID: 1363951195942017155, guid: c1fde00d1173c8f4d907bf7dacaea110, type: 3}
+  - {fileID: 5818047024108718893, guid: 12a0b00797064f148a4b2390ea6baed0, type: 3}
+  - {fileID: 4805982523047850065, guid: 2976a3938d9ab024fa06f872fdfaa4d7, type: 3}
+  floorPrefab: {fileID: 924164010664886438, guid: edb9ca8fc7ced5d4f8fb0cf9ef557c47, type: 3}
+  ceilingPrefab: {fileID: 924164010664886438, guid: edb9ca8fc7ced5d4f8fb0cf9ef557c47, type: 3}
+  billboardPrefabs:
+  - {fileID: 6896683071365528217, guid: 425255dd573320b4eae2160cafcda168, type: 3}
+  billboardChance: 0.08
+  antennaPrefabs:
+  - {fileID: 899398383732090220, guid: 3758d29d418ca524691c7b65da6b5191, type: 3}
+  antennaChance: 0.31
