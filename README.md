@@ -47,7 +47,7 @@ Developed in **Unity Engine (C#)**, the project focuses on generating dynamic ci
 
 | Role | Members |
 |------|----------|
-| **Engineer** | **Anca Custură** |
+| **Engineer** | Anca Custură |
 | **Artist** | Irem Dogan |
 
 ---
